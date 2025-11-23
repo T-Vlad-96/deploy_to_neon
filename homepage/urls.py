@@ -6,4 +6,4 @@ urlpatterns = [
     path('', views.index, name='index'),
 ]
 
-APP_NAME = 'homepage'
+app_name = 'homepage'
